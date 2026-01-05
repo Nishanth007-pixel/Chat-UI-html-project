@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Style Chat UI</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e6e6e6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .chat-container {
+            width: 400px;
+            height: 600px;
+            background: #000000;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        
+        .chat-header {
+            background: #0088cc;
+            color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 15px;
+            background: #b3becf;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .message {
+            max-width: 70%;
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            line-height: 1.4;
+            word-wrap: break-word;
+        }
+
+        .received {
+            background: #cce5ff;
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+        }
+
+        .sent {
+            background: #dcf8c6;
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+        }
+
+        .chat-input {
+            display: flex;
+            padding: 10px;
+            border-top: 1px solid #d1d1d1;
+            background: #f7f7f7;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 25px;
+            border: 1px solid #dbdbdb;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .chat-input input:focus {
+            border-color: #0382c1;
+            box-shadow: 0 0 5px rgba(0, 136, 204, 0.5);
+        }
+
+        .chat-input button {
+            margin-left: 10px;
+            padding: 10px 18px;
+            border-radius: 25px;
+            border: none;
+            background: #0088cc;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .chat-input button:hover {
+            background: #018fd6;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        Telegram Chat UI
+    </div>
+
+    <div class="chat-messages">
+        <div class="message received">Hey! How’s it going?</div>
+        <div class="message sent">Hey! I’m good, just a bit tired from work. You?</div>
+        <div class="message received">Same here. Long day. Did you end up watching that show we talked about?</div>
+        <div class="message sent">Yeah! Finished it last night. Totally hooked. That plot twist was insane!</div>
+        <div class="message received">You know right? I didn’t see that coming at all.</div>
+        <div class="message sent">We should binge-watch the next season together.</div>
+        <div class="message received">Definitely!</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Enter a message...">
+        <button>Send➜</button>
+    </div>
+
+</div>
+
+</body>
+</html>
